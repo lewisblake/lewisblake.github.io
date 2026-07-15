@@ -12,7 +12,7 @@ redirect_from:
   - /about.html
 ---
 
-Hi, I'm Lewis. My background is in statistics, machine learning, and optimization. 
+Hi, I'm Lewis. My background is in statistics, machine learning, and high performance computing. 
 
 I currently work as a Senior Software Developer at [Statkraft](https://www.statkraft.com/), Europe's largest renewable energy company, where I develop data-driven systems for energy management and trading. Previously, I worked as a Computational Scientist at the [Norwegian Meteorological Institute](https://www.met.no/), developing machine learning-based forecasting models and contributing to the [European CAMS project](https://atmosphere.copernicus.eu/) and [CAMEO](https://www.cameo-project.eu/).
 
