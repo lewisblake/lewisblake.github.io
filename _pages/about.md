@@ -45,7 +45,7 @@ I hold a B.A. from [Hampshire College](https://hampshire.edu/) concentrating in 
 <div class="skill-tags">
 <span class="skill-tag">Pandas</span>
 <span class="skill-tag">NumPy</span>
-<span class="skill-tag">Docker</span>
+<span class="skill-tag">Podman</span>
 <span class="skill-tag">Kubernetes</span>
 <span class="skill-tag">Git</span>
 </div>
