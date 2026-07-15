@@ -40,15 +40,16 @@ Python package providing a parallel computing interface to the L-BFGS-B optimize
 ## Professional Work
 
 ### Statkraft (Current)
-Developing data-driven systems for energy management and trading operations. Focus areas include:
-- Large-scale weather and hydrological data pipelines
-- Operational analytics and decision support systems
+Building the ETL pipeline underpinning Statkraft's flagship long-term energy market model — internally described as the most significant change to the platform in fifteen years. Focus areas include:
+- Kubernetes health-check redesign and observability infrastructure that cut production incidents from multiple per week to near zero
+- The team's first Kubernetes-based test environment, built with Kustomize
+- Upstreaming a patch to the open-source FIMEX library to unblock an OS migration
 
 ### Norwegian Meteorological Institute
-Developed machine learning-based air pollution forecasting models and contributed to the Copernicus Atmosphere Monitoring Service (CAMS):
-- ML models for air quality prediction
-- Data fusion techniques for air quality modeling
-- Model evaluation and uncertainty quantification
+Led development of machine learning models for air quality forecasting and contributed to the Copernicus Atmosphere Monitoring Service (CAMS):
+- Machine learning models for air quality forecasting and uncertainty quantification methods for chemical transport models
+- Pollution deposition modeling for Norway and air pollution modeling for the Netherlands using ML-based data fusion techniques
+- Lead developer of pyaerocom (see Open Source Projects above)
 
 ### NCAR Research
 Created scalable algorithms for massive spatial datasets:

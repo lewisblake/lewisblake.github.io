@@ -11,7 +11,7 @@ redirect_from:
 
 <p align="center" style="margin: 2em auto;">
   For complete employment history, software contributions, publications, and more details:<br><br>
-  <a href="/files/LewisBlakeResume.pdf" class="btn--primary-modern">
+  <a href="/files/LewisBlakeCV.pdf" class="btn--primary-modern">
     <i class="fas fa-download"></i> Download Full CV (PDF)
   </a>
 </p>
@@ -30,14 +30,15 @@ redirect_from:
 - **B.A. in Mathematics**, 2016 — Hampshire College
 
 ## Experience
-**Senior Software Developer** | [Statkraft](https://www.statkraft.com/) | Oct 2024 - Present
-- Developing data-driven systems for energy management and trading operations
-- Building pipelines for large-scale weather, hydrological, and market data analysis
+**Senior Software Developer** | [Statkraft](https://www.statkraft.com/) | Oct 2025 - Present
+- Built the ETL pipeline for large volumes of spatio-temporal data underpinning Statkraft's flagship long-term energy market model — internally described as the most significant change to the platform in fifteen years
+- Reduced production incidents from multiple per week to near zero ahead of a major launch, through a Kubernetes health-check redesign and new observability infrastructure
+- Delivered the team's first Kubernetes-based test environment using Kustomize, closing a gap that had constrained testing for years
 
-**Computational Scientist** | [Norwegian Meteorological Institute](https://www.met.no) | Mar 2022 - Sep 2024
-- Developed machine learning-based air pollution forecasting models for operational use
-- Managed contracts for Copernicus Atmosphere Monitoring Service (CAMS)
-- Applied data fusion techniques for air quality modeling
+**Researcher / Computational Scientist** | [Norwegian Meteorological Institute](https://www.met.no) | Mar 2022 - Sep 2025
+- Led development of [pyaerocom](https://github.com/metno/pyaerocom), a Python package for climate and air quality model evaluation used throughout NMI's research and operations
+- Led development of machine learning models for air quality forecasting and uncertainty quantification methods for chemical transport models
+- Advanced pollution deposition modeling for Norway and air pollution modeling for the Netherlands using ML-based data fusion techniques
 
 **Ph.D. Researcher** | Colorado School of Mines & NCAR | 2017 - 2021
 - Created parallel computing algorithms reducing computation time by 75% for massive datasets
