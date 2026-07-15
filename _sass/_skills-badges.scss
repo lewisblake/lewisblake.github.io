@@ -1,28 +1,8 @@
 /* ==========================================================================
-   Enhanced Skills Badges
+   Skills Tags
    ========================================================================== */
 
-/* Container for skills badges */
-.page__content h3 + p img[src*="shields.io"],
-.page__content h3 + p a img[src*="shields.io"] {
-  margin: 0.4em 0.3em;
-  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
-  border-radius: 6px;
-  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
-  display: inline-block;
-  
-  &:hover {
-    transform: translateY(-3px) scale(1.05);
-    box-shadow: 0 6px 12px rgba(0, 0, 0, 0.15);
-  }
-  
-  &:active {
-    transform: translateY(-1px) scale(1.02);
-    box-shadow: 0 3px 6px rgba(0, 0, 0, 0.12);
-  }
-}
-
-/* Wrapper for badge sections with better spacing */
+/* Section headers above a tag row */
 .page__content h3 {
   margin-top: 2em;
   margin-bottom: 0.75em;
@@ -33,40 +13,52 @@
   padding-bottom: 0.5em;
 }
 
-/* Paragraph containing badges */
-.page__content h3 + p {
+/* Row of tags */
+.skill-tags {
   display: flex;
   flex-wrap: wrap;
   gap: 0.5em;
   margin-bottom: 1.5em;
-  align-items: center;
 }
 
-/* Staggered animation for badges on page load */
-.page__content img[src*="shields.io"] {
+/* Individual tag */
+.skill-tag {
+  display: inline-block;
+  padding: 0.4em 0.9em;
+  border: 1px solid mix($info-color, $background-color, 35%);
+  border-radius: 999px;
+  background-color: mix($info-color, $background-color, 8%);
+  color: $info-color;
+  font-size: 0.75em;
+  font-weight: 600;
+  letter-spacing: 0.03em;
+  text-transform: uppercase;
+  white-space: nowrap;
+  transition: transform 0.3s ease, box-shadow 0.3s ease, background-color 0.3s ease;
   animation: fadeInUp 0.5s ease-out backwards;
-  
-  &:nth-of-type(1) { animation-delay: 0.05s; }
-  &:nth-of-type(2) { animation-delay: 0.1s; }
-  &:nth-of-type(3) { animation-delay: 0.15s; }
-  &:nth-of-type(4) { animation-delay: 0.2s; }
-  &:nth-of-type(5) { animation-delay: 0.25s; }
-  &:nth-of-type(6) { animation-delay: 0.3s; }
-  &:nth-of-type(7) { animation-delay: 0.35s; }
-  &:nth-of-type(8) { animation-delay: 0.4s; }
+
+  &:hover {
+    transform: translateY(-2px);
+    background-color: mix($info-color, $background-color, 16%);
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  }
+
+  @for $i from 1 through 12 {
+    &:nth-of-type(#{$i}) { animation-delay: $i * 0.05s; }
+  }
 }
 
 /* Specializations list styling */
 .page__content h3 + ul {
   list-style: none;
   padding-left: 0;
-  
+
   li {
     padding: 0.75em 0;
     padding-left: 1.5em;
     position: relative;
     transition: all 0.3s ease;
-    
+
     &:before {
       content: "▸";
       position: absolute;
@@ -76,15 +68,15 @@
       font-size: 1.2em;
       transition: all 0.3s ease;
     }
-    
+
     &:hover {
       padding-left: 1.75em;
-      
+
       &:before {
         transform: translateX(4px);
       }
     }
-    
+
     strong {
       color: $link-color;
       font-weight: 600;
@@ -98,19 +90,22 @@
     color: var(--heading-color);
     border-bottom-color: var(--border-color);
   }
-  
-  .page__content img[src*="shields.io"] {
-    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.3);
-    
+
+  .skill-tag {
+    border-color: var(--link-color);
+    background-color: rgba(6, 182, 212, 0.1);
+    color: var(--link-color);
+
     &:hover {
-      box-shadow: 0 6px 12px rgba(6, 182, 212, 0.3);
+      background-color: rgba(6, 182, 212, 0.2);
+      box-shadow: 0 4px 8px rgba(0, 0, 0, 0.3);
     }
   }
-  
+
   .page__content h3 + ul li:before {
     color: var(--link-color);
   }
-  
+
   .page__content h3 + ul li strong {
     color: var(--link-color);
   }
@@ -118,11 +113,7 @@
 
 /* Responsive adjustments */
 @media (max-width: 768px) {
-  .page__content h3 + p {
+  .skill-tags {
     justify-content: center;
-  }
-  
-  .page__content h3 + p img[src*="shields.io"] {
-    margin: 0.3em 0.2em;
   }
 }
