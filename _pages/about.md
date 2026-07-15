@@ -1,7 +1,7 @@
 ---
 permalink: /
 title: ""
-excerpt: "Senior Software Developer specializing in data-driven systems, machine learning, and quantitative analysis for energy and environmental applications."
+excerpt: "Senior Software Developer specializing in data infrastructure, machine learning, and quantitative analysis for energy markets. PhD-trained, HPC-focused."
 author_profile: true
 header:
   overlay_image: sanjuans.jpg
