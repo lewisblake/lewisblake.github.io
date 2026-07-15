@@ -4,7 +4,7 @@ title: ""
 excerpt: "Senior Software Developer specializing in data-driven systems, machine learning, and quantitative analysis for energy and environmental applications."
 author_profile: true
 header:
-  overlay_image: sanjuans.png
+  overlay_image: sanjuans.jpg
   overlay_filter: 0.2 # same as adding an opacity of 0.2 to a black background
   caption: "Photo credit: Ross Ring-Jarvi"
 redirect_from: 
